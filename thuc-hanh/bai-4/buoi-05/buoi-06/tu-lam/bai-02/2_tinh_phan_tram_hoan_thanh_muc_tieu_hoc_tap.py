@@ -1,0 +1,5 @@
+so_phut_hoc=int(input("Nhập số phút học: "))
+muc_tieu=int(input("Nhập số phút mục tiêu: "))
+ti_le_hoan_thanh=lambda so_phut_hoc,muc_tieu:min(so_phut_hoc/muc_tieu*100,100)
+ket_qua=ti_le_hoan_thanh(so_phut_hoc,muc_tieu)
+print(f"Tỉ lệ hoàn thành mục tiêu là: {ket_qua:.2f}%")
